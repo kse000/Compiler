@@ -1,0 +1,29 @@
+Program {
+    # Declaration of variables
+    make count Integer;
+    make total Integer;
+    make tempMul Integer;
+
+    # Initialization
+    put 0 total;
+    put 1 count; 
+
+    # While Loop to sum numbers 1 to 5
+    while count <= 5 {
+        put total + count total;
+        put count + 1 count;
+    }
+
+    # Output the result
+    Output total;
+
+    # Conditional Logic
+    if total > 10 {
+        # Assignment using arithmetic
+        put total * 2 tempMul;
+        Output tempMul;
+    } else {
+        Output 0;
+    }
+
+} EndProgram

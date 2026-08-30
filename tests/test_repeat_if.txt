@@ -1,0 +1,30 @@
+Program {
+    # Repeat loop with nested ifs
+    make a Integer;
+    make b Integer;
+    make sum Integer;
+
+    put 1 a;
+    put 1 b;
+    put 0 sum;
+
+    repeat from 1 to 4 action {
+        if a < b {
+            if b - a >= 2 {
+                put sum + (b * 2) sum;
+            } else {
+                put sum + 1 sum;
+            }
+        } else {
+            if a = b {
+                put sum + 10 sum;
+            } else {
+                put sum + 3 sum;
+            }
+        }
+        put a + 1 a;
+        put b + 2 b;
+    }
+
+    Output sum;
+} EndProgram

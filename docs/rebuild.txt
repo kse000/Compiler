@@ -1,0 +1,5 @@
+bison -d natlang.y
+  - flex NATLANG.lex
+  - gcc -o natlang natlang.tab.c lex.yy.c symbol_table.c quadruplets.c pile.c -lfl
+
+  ./natlang < test_code.txt

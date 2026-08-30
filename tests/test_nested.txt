@@ -1,0 +1,34 @@
+Program {
+    # Nested while and if inside if
+    make i Integer;
+    make j Integer;
+    make total Integer;
+    make flag Bool;
+
+    put 1 i;
+    put 0 total;
+    put true flag;
+
+    while i <= 3 {
+        put 1 j;
+        while j <= 4 {
+            if (i * j) % 2 = 0 {
+                put total + (i * j) total;
+            } else {
+                put total + 1 total;
+            }
+
+            if flag AND (j = 3 OR i = 2) {
+                put false flag;
+            } else {
+                put flag flag;
+            }
+
+            put j + 1 j;
+        }
+        put i + 1 i;
+    }
+
+    Output total;
+    Output flag;
+} EndProgram

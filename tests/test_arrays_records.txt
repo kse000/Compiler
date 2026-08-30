@@ -1,0 +1,24 @@
+Program {
+    # Arrays, records, and field assignments
+    make idx Integer;
+    make values Array[5] of Integer;
+    make info record { name Text, age Integer, active Bool };
+
+    put 0 idx;
+    put 10 values[0];
+    put 20 values[1];
+    put 30 values[2];
+    put 40 values[3];
+    put 50 values[4];
+
+    put "Alice" info.name;
+    put 22 info.age;
+    put true info.active;
+
+    while idx < 5 {
+        Output values[idx];
+        put idx + 1 idx;
+    }
+
+    Output "done";
+} EndProgram

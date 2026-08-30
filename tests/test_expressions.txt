@@ -1,0 +1,24 @@
+Program {
+    # Expression precedence, power, modulo, and NOT
+    make x Integer;
+    make y Integer;
+    make z Integer;
+    make ok Bool;
+
+    put 2 x;
+    put 3 y;
+    put 0 z;
+
+    put x + y * 4 z;
+    put z % 5 z;
+    put z ** 2 z;
+
+    if NOT (z < 10) {
+        put true ok;
+    } else {
+        put false ok;
+    }
+
+    Output z;
+    Output ok;
+} EndProgram

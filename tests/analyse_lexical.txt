@@ -1,0 +1,3 @@
+Program{make x; @}EndProgram
+
+Program{make x; put 5 x;}EndProgram
